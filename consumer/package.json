@@ -10,7 +10,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@pact-foundation/pact": "17.1.5",
+    "@pact-foundation/pact": "17.1.6",
     "jest": "30.5.2"
   },
   "dependencies": {
